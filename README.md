@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Pascal 👋
 
-<!--
-**pasukistudio/pasukistudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Founder and developer behind Pasuki Studio
 
-Here are some ideas to get you started:
+I build modern apps and digital tools with a focus on clean design, useful features and a great user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current projects
+
+### Elyra Budget
+
+A modern budgeting app for managing expenses, budgets, fixed costs, savings goals and personal finances.
+
+### Elyra Vita
+
+A personal daily companion for nutrition, habits, tasks, health, recipes and everyday organization.
+
+## 🛠️ Technologies
+
+- Swift
+- SwiftUI
+- Xcode
+- SwiftData
+- CloudKit
+- iCloud
+- Git & GitHub
+
+## 🌱 Currently learning
+
+I'm continuously improving my knowledge of iOS development, software architecture and user-interface design.
+
+## 📫 Pasuki Studio
+
+More apps, development projects and social-media content are coming soon.
